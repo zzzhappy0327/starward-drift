@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starward Drift — a survey of the Vael Reach</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three.module.min.js" } }
+</script>
+</head>
+<body>
+<canvas id="scene"></canvas>
+
+<header id="hud">
+  <div class="hud-block fuel-block">
+    <label>FUEL</label>
+    <div id="fuel-bar"><div id="fuel-fill"></div></div>
+    <span id="fuel-text">100 / 100</span>
+  </div>
+  <div class="hud-block"><label>DATA CORES</label><strong id="cores-text">0</strong></div>
+  <div class="hud-block"><label>SITES SCANNED</label><strong id="sites-text">0 / 7</strong></div>
+  <div class="hud-block"><span id="upgrade-text"></span></div>
+</header>
+
+<aside id="log-panel">
+  <h2>Discovery Log</h2>
+  <ul id="log-list"></ul>
+</aside>
+
+<div id="prompt"></div>
+
+<div id="scan-wrap">
+  <div id="scan-label">Scanning</div>
+  <div id="scan-bar"><div id="scan-fill"></div></div>
+</div>
+
+<div id="map-wrap"><canvas id="map-canvas" width="760" height="560"></canvas></div>
+
+<section id="start-screen" class="overlay">
+  <h1>STARWARD DRIFT</h1>
+  <p class="premise">Chart all seven sites of the Vael Reach before the Kestrel runs dry.</p>
+  <p class="controls">Steer with the mouse &middot; W / &uarr; or hold click to thrust &middot; Shift boosts &middot; A/D turn &middot; hold E in range to scan &middot; M sector chart &middot; R restart</p>
+  <button id="launch-button" type="button">Launch the survey</button>
+</section>
+
+<section id="win-screen" class="overlay hidden">
+  <h1>MISSION COMPLETE</h1>
+  <p id="win-stats"></p>
+  <button id="win-restart" type="button">Fly it again</button>
+</section>
+
+<section id="lose-screen" class="overlay hidden">
+  <h1>ADRIFT</h1>
+  <p>The tank is dry and the Reach is quiet. The Kestrel drifts on, unsung.</p>
+  <button id="lose-restart" type="button">Refuel and retry</button>
+</section>
+
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
