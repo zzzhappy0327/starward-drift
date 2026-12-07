@@ -14,7 +14,7 @@ Plain static files with three.js (r160, vendored under `game/vendor/`) as ES mod
 
 Entered in [best-space-exploration-game on make.fun](https://make.fun/c/best-space-exploration-game-20261204-1200).
 
-![Competition badge](https://make.fun/c/best-space-exploration-game-20261204-1200/badge.svg)
-![Rank badge](https://make.fun/c/best-space-exploration-game-20261204-1200/badge/zzzhappy0327/starward-drift/rank.svg)
-![Reward badge](https://make.fun/c/best-space-exploration-game-20261204-1200/badge/zzzhappy0327/starward-drift/reward.svg)
+![Competition badge](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)
+![Rank badge](https://make.fun/badge/best-space-exploration-game-20261204-1200/zzzhappy0327/starward-drift/rank.svg)
+![Reward badge](https://make.fun/badge/best-space-exploration-game-20261204-1200/zzzhappy0327/starward-drift/reward.svg)
 
